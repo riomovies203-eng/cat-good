@@ -17,3 +17,4 @@ Open in Android Studio, or run `gradle assembleRelease` (needs the Android SDK, 
 ## Install on BB10 (10.3.x)
 Copy the APK to the phone and open it from the file manager, or: `blackberry-deploy -installApp -device <ip> -password <pw> CatGood.apk`
 If the APK won't install, repackage with `bar-dex`/`blackberry-apkdeploy` from the BB10 Android tools.
+Also, the APK is in the source code. Press Download to get it.
