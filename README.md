@@ -12,7 +12,7 @@ A tiny OS-style shell app for BlackBerry 10's Android runtime (API 18), with bui
 - Long-press on home: meow
 
 ## Build
-Open in Android Studio, or run `gradle assembleRelease` (needs the Android SDK, platform 33). APK ends up in app/build/outputs/apk/.
+Open in Android Studio, or run `gradle assembleRelease` (needs the Android SDK, platform 34). APK ends up in app/build/outputs/apk/.
 
 ## Install on BB10 (10.3.x)
 Copy the APK to the phone and open it from the file manager, or: `blackberry-deploy -installApp -device <ip> -password <pw> CatGood.apk`
