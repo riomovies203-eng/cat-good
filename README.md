@@ -1,7 +1,7 @@
 > # ⚠️ NOT READY
-> **Cat Good is still in development and is not ready to use.** Planned release: **Dec 18**. Don't install builds from this repo yet.
+> **Cat Good is still in development and is not ready to use.** Planned release: **Dec 24**. Don't install builds from this repo if you want the full version.
 
-# Cat Good (v1.0, releasing Dec 18)
+# Cat Good (v1.0, releasing Dec 24)
 A tiny OS-style shell app for BlackBerry 10's Android runtime (API 18), with built-in apps and gesture control.
 
 ## Gestures
