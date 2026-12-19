@@ -29,4 +29,4 @@ If the APK won't install, repackage with `bar-dex`/`blackberry-apkdeploy` from t
 Download `app-debug.apk` from the files listed in this GitHub repository.
 
 ## NOTICE
-Cat Good is running on BB10s Android runtime which needs a higher version like 10.3.
+CAT GOOD is designed for BlackBerry 10 devices running OS 10.3 or later. Compatibility has not yet been confirmed on every device.
